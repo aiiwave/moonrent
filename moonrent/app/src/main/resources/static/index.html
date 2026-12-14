@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MoonRent: rent a car in Almaty, Astana and Shymkent. Pick a car, choose your dates, book in minutes.">
+  <title>MoonRent: car rental in Kazakhstan</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <a class="brand" href="#/" aria-label="MoonRent home">
+      <img src="/favicon.svg" alt="" width="34" height="34">
+      <span>MoonRent</span>
+    </a>
+    <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" aria-label="Main"></nav>
+    <div id="account" class="account"></div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="foot-inner">
+      <div>
+        <div class="brand small"><img src="/favicon.svg" alt="" width="28" height="28"><span>MoonRent</span></div>
+        <p>Car rental in Almaty, Astana and Shymkent. Clear prices, no hidden fees.</p>
+      </div>
+      <div>
+        <h4>Rent</h4>
+        <a href="#/cars">All cars</a>
+        <a href="#/map">Pickup points</a>
+        <a href="#/bookings">My bookings</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="/swagger-ui.html">API docs</a>
+        <a href="/actuator/health">Service status</a>
+      </div>
+    </div>
+    <div class="foot-bottom">MoonRent. Prices are in Kazakhstani tenge (KZT).</div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
