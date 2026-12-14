@@ -11,6 +11,18 @@
 
   const $ = (id) => document.getElementById(id);
 
+  function carImg(src, alt, extra) {
+    const remote = /^https:\/\//.test(src || '');
+    const fallback = remote ? '/img/cars/placeholder.svg' : (src || '/img/cars/placeholder.svg');
+    const first = remote ? src : fallback.replace(/\.svg$/, '.jpg');
+    const attrs = Object.assign({ src: first, alt: alt || '' }, extra || {});
+    attrs.onerror = (event) => {
+      event.target.onerror = null;
+      event.target.src = fallback;
+    };
+    return el('img', attrs);
+  }
+
   function el(tag, attrs, ...children) {
     const node = document.createElement(tag);
     Object.entries(attrs || {}).forEach(([key, value]) => {
@@ -204,7 +216,7 @@
   function carCard(car) {
     return el('a', { class: 'card car', href: '#/cars/' + car.id },
       el('div', { class: 'img-wrap' },
-        el('img', { src: car.photo, alt: car.name, loading: 'lazy' }),
+        carImg(car.photo, car.name, { loading: 'lazy' }),
         el('span', { class: 'tag' }, CLASS_LABEL[car.carClass] || car.carClass)),
       el('div', { class: 'body' },
         el('h3', {}, car.name),
@@ -347,7 +359,7 @@
       if (!list.length) return null;
       const from = Math.min(...list.map((c) => Number(c.pricePerDay)));
       return el('a', { class: 'tile', href: '#/cars?carClass=' + value },
-        el('img', { src: list[0].photo, alt: '', loading: 'lazy' }),
+        carImg(list[0].photo, '', { loading: 'lazy' }),
         el('div', {}, el('b', {}, label), el('span', {}, 'from ' + money(from) + ' / day')));
     });
 
@@ -612,7 +624,7 @@
       el('div', { class: 'crumbs' }, el('a', { href: '#/cars' }, 'Cars'), ' / ', car.name),
       el('div', { class: 'detail-grid' },
         el('div', {},
-          el('div', { class: 'gallery' }, el('img', { src: car.photo, alt: car.name })),
+          el('div', { class: 'gallery' }, carImg(car.photo, car.name)),
           el('h1', {}, car.name, el('span', { class: 'tag inline' }, CLASS_LABEL[car.carClass])),
           el('div', { class: 'sub lg' }, icon('pin', 17), car.location + ', ' + car.city),
           el('div', { class: 'spec-grid' }, specs.map(([k, v]) => el('div', {}, el('span', {}, k), el('b', {}, String(v))))),
@@ -797,7 +809,7 @@
   function bookingCard(b, onCancel) {
     const cancellable = b.status === 'REQUESTED' || b.status === 'APPROVED';
     return el('article', { class: 'booking-card' },
-      el('img', { src: b.photo || '/img/cars/placeholder.svg', alt: b.carName || b.title }),
+      carImg(b.photo, b.carName || b.title),
       el('div', { class: 'bc-body' },
         el('div', { class: 'bc-top' }, el('h3', {}, b.carName || b.title), statusBadge(b.status)),
         el('div', { class: 'sub' }, icon('pin', 15), (b.city || '') + ' \u00b7 ' + b.businessKey),
@@ -1027,7 +1039,7 @@
       holder.replaceChildren(el('div', { class: 'table-wrap' }, el('table', {},
         el('thead', {}, el('tr', {}, ['Car', 'Class', 'Pickup point', 'Price / day', 'Catalog', ''].map((h) => el('th', {}, h)))),
         el('tbody', {}, r.json.map((c) => el('tr', { class: c.active ? '' : 'dim' },
-          el('td', {}, el('div', { class: 'thumb-row' }, el('img', { src: c.photo, alt: '' }), el('div', {}, el('b', {}, c.name), el('small', {}, String(c.year))))),
+          el('td', {}, el('div', { class: 'thumb-row' }, carImg(c.photo, ''), el('div', {}, el('b', {}, c.name), el('small', {}, String(c.year))))),
           el('td', {}, CLASS_LABEL[c.carClass]),
           el('td', {}, c.location + ', ' + c.city),
           el('td', {}, money(c.pricePerDay)),

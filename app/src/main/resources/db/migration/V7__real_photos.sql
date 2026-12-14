@@ -1,0 +1,16 @@
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2013_Kia_Rio_LX_5-door,_front_right,_04-04-2023.jpg?width=900' WHERE photo = '/img/cars/kia-rio.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2024_Volkswagen_Polo_Track_1.6_MSi_(front).jpg?width=900' WHERE photo = '/img/cars/volkswagen-polo.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2014-2017_Hyundai_Solaris_Sedan_(front).jpg?width=900' WHERE photo = '/img/cars/hyundai-solaris.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2010_Chevrolet_Cobalt_LT,_Front_Right,_05-19-2021.jpg?width=900' WHERE photo = '/img/cars/chevrolet-cobalt.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2018_GAC-Toyota_Camry_(front).jpg?width=900' WHERE photo = '/img/cars/toyota-camry.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2024_Skoda_Octavia_110TSI_Select_front.jpg?width=900' WHERE photo = '/img/cars/skoda-octavia.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2022_Hyundai_Elantra_N_in_Fiery_Red,_Front_Left,_04-18-2022.jpg?width=900' WHERE photo = '/img/cars/hyundai-elantra.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2019_Hyundai_Tucson_Front-Side.jpg?width=900' WHERE photo = '/img/cars/hyundai-tucson.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2018_Toyota_RAV4_25th_Anniversary_white_front.jpg?width=900' WHERE photo = '/img/cars/toyota-rav4.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2014_Nissan_Qashqai_Front_On.jpg?width=900' WHERE photo = '/img/cars/nissan-qashqai.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/TLC_Prado_150.jpg?width=900' WHERE photo = '/img/cars/toyota-land-cruiser-prado.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/2018_Toyota_Alphard_V6_(front).jpg?width=900' WHERE photo = '/img/cars/toyota-alphard.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/Kia_Carnival_front_-_2006.jpg?width=900' WHERE photo = '/img/cars/kia-carnival.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes_Benz_W213_at_NAAS_2016.jpg?width=900' WHERE photo = '/img/cars/mercedes-benz-e-class.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/BMW_5-Series_(G30)_520d_(2017)_(53327037455).jpg?width=900' WHERE photo = '/img/cars/bmw-5-series.svg';
+UPDATE car SET photo = 'https://commons.wikimedia.org/wiki/Special:FilePath/White_Tesla_Model_3_(front).jpg?width=900' WHERE photo = '/img/cars/tesla-model-3.svg';

@@ -74,7 +74,7 @@ class BookingFlowIntegrationTest {
         mvc.perform(get(CARS))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.length()").value(16))
-                .andExpect(jsonPath("$[0].photo").value(org.hamcrest.Matchers.startsWith("/img/cars/")))
+                .andExpect(jsonPath("$[0].photo").value(org.hamcrest.Matchers.startsWith("https://")))
                 .andExpect(jsonPath("$[0].pricePerDay").isNumber());
     }
 
