@@ -1,8 +1,0 @@
-target/
-.idea/
-*.iml
-.env
-.env.*
-*.log
-.DS_Store
-node_modules/
